@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Latest Movies Updates</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#080d18;
+    color:white;
+    padding:15px;
+}
+
+.container{
+    max-width:480px;
+    margin:auto;
+    background:#111a2b;
+    border-radius:18px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 25px #0008;
+}
+
+.logo{
+    font-size:27px;
+    font-weight:bold;
+    color:#ffcc00;
+    margin-bottom:10px;
+}
+
+.tagline{
+    color:#bbb;
+    font-size:14px;
+    margin-bottom:22px;
+}
+
+.main-title{
+    font-size:23px;
+    margin-bottom:15px;
+}
+
+.movie-image{
+    width:165px;
+    height:165px;
+    border-radius:50%;
+    border:4px solid #ffcc00;
+    object-fit:cover;
+    margin-bottom:18px;
+}
+
+.description{
+    color:#ddd;
+    font-size:14px;
+    line-height:1.7;
+    margin-bottom:22px;
+}
+
+.join-btn{
+    display:block;
+    background:#229ED9;
+    color:white;
+    text-decoration:none;
+    padding:16px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.join-btn:hover{
+    background:#087db8;
+}
+
+.section{
+    background:#1a263a;
+    border-radius:12px;
+    padding:16px;
+    margin-top:15px;
+}
+
+.section h3{
+    color:#ffcc00;
+    margin-bottom:10px;
+}
+
+.section p{
+    color:#ddd;
+    font-size:14px;
+    line-height:1.7;
+}
+
+.footer{
+    color:#888;
+    font-size:12px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">🎬 MOVIE WORLD</div>
+
+    <div class="tagline">
+        Latest Movie Updates & Entertainment
+    </div>
+
+    <h2 class="main-title">
+        Latest Movies Collection
+    </h2>
+
+    <!-- Movie Image -->
+    <img src="movie.jpg" class="movie-image"
+    alt="Movie Poster">
+
+    <p class="description">
+        Get updates about upcoming movies,
+        official trailers, release dates and
+        entertainment news.
+        Join our Telegram community for updates.
+    </p>
+
+    <!-- Telegram Link -->
+    <a class="join-btn"
+    href="https://t.me/YOUR_CHANNEL"
+    target="_blank">
+        ✈ JOIN TELEGRAM CHANNEL
+    </a>
+
+    <div class="section">
+        <h3>🎥 Latest Movie Updates</h3>
+        <p>
+            Latest movie announcements<br>
+            Official trailers and teasers<br>
+            Movie release information<br>
+            Entertainment news
+        </p>
+    </div>
+
+    <div class="section">
+        <h3>⭐ Join Our Community</h3>
+        <p>
+            Join our Telegram channel
+            to receive the latest movie
+            announcements and updates.
+        </p>
+    </div>
+
+    <div class="footer">
+        © 2026 Movie World | All Rights Reserved
+    </div>
+
+</div>
+
+</body>
+</html>
